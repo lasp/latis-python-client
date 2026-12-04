@@ -13,12 +13,10 @@ import xarray as xr
 import urllib.parse
 
 from typing import List, Any, Union, Optional
-
-from latis.metadata import apply_metadata
 from requests import Response, get, post
 from requests.auth import AuthBase, HTTPBasicAuth
 
-from metadata import DatasetMetadata, VariableMetadata
+from latis.metadata import apply_metadata, DatasetMetadata
 
 
 def read_data(base_url, dataset, start_time, end_time, api_key=None,
