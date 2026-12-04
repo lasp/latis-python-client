@@ -7,6 +7,8 @@ A client library for making LaTiS requests in Python.
 Installation
 ============
 
+Python 3.10 or greater is required.
+
 We do not yet publish to PyPI so you need to install from Git:
 
 .. code:: bash
