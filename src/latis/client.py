@@ -148,7 +148,6 @@ def read_catalog(base_url, depth=1, api_key=None, api_key_header="x-api-key", us
     return catalog_response
 
 
-def _make_dap2_query(base, dataset, query, auth):
 def _make_dap2_query(base, dataset, query, auth) -> Response:
     """
     Makes a DAP 2 request to a LaTiS instance for a single dataset.
@@ -203,7 +202,7 @@ def _make_dap2_metadata_query(base, dataset, auth) -> DatasetMetadata:
         metadata_bundle (DatasetMetadata): Dataset metadata containing both dataset and variable-level metadata
     """
 
-    url = f"{_joinUrl(base, dataset)}.meta"
+    url = f"{_join_url(base, dataset)}.meta"
 
     res = get(url, auth=auth)
     res.raise_for_status()
